@@ -17,7 +17,7 @@ int main(){
 
     cout << "a multiplicação é de: " << num1 * num2 <<endl;
 
-   if(! = 0){
+   if(num2 != 0){
     cout << "a divisão é de: " << num1 / num2 <<endl;
    } else {
     cout << "divisão por zero não é permitida" << endl;
